@@ -1,0 +1,29 @@
+name: BIST 50 Swing Tarama
+
+on:
+  schedule:
+    - cron: '30 15 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  tarama:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Paketleri kur
+        run: pip install yfinance pandas
+      - name: BIST 50 tara
+        run: python scanner.py
+      - name: Sonuclari kaydet
+        run: |
+          git config user.name "BIST Radar Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data.json
+          git diff --staged --quiet || git commit -m "BIST 50 gunluk swing tarama guncellendi"
+          git push
