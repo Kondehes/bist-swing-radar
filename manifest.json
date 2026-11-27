@@ -1,0 +1,8 @@
+{
+  "name": "BIST 50 Swing Radar",
+  "short_name": "BIST Radar",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090f1a",
+  "theme_color": "#090f1a"
+}
