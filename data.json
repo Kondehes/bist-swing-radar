@@ -1,5 +1,1354 @@
 {
-  "guncelleme": "İlk tarama çalışıyor (1 dk içinde yenile)...",
-  "toplam": 0,
-  "hisseler": []
+  "guncelleme": "28.11.2026 00:37",
+  "toplam": 50,
+  "hisseler": [
+    {
+      "kod": "ALARK",
+      "fiyat": 102.5,
+      "degisim": 3.22,
+      "skor": 74,
+      "trend": "Toparlanma",
+      "rsi": 49.8,
+      "macd": -0.38,
+      "macd_sig": -0.235,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 0.85,
+      "ema20": 102.36,
+      "ema50": 103.36,
+      "ema200": 101.72,
+      "fibo": {
+        "h60": 119.9,
+        "l60": 89.1,
+        "f382": 108.13,
+        "f500": 104.5,
+        "f618": 100.87
+      },
+      "sinyaller": [
+        "EMA200 Üstü",
+        "Fibo Destek"
+      ]
+    },
+    {
+      "kod": "THYAO",
+      "fiyat": 309.75,
+      "degisim": -0.56,
+      "skor": 72,
+      "trend": "Yükseliş",
+      "rsi": 54.7,
+      "macd": 9.897,
+      "macd_sig": 10.509,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 0.67,
+      "ema20": 308.19,
+      "ema50": 298.61,
+      "ema200": 298.34,
+      "fibo": {
+        "h60": 333.5,
+        "l60": 242.2,
+        "f382": 298.62,
+        "f500": 287.85,
+        "f618": 277.08
+      },
+      "sinyaller": [
+        "EMA20>50",
+        "EMA200 Üstü"
+      ]
+    },
+    {
+      "kod": "BRSAN",
+      "fiyat": 641.0,
+      "degisim": 0.63,
+      "skor": 69,
+      "trend": "Düşüş / Baskı",
+      "rsi": 48.3,
+      "macd": -5.062,
+      "macd_sig": -4.79,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 1.25,
+      "ema20": 644.15,
+      "ema50": 648.8,
+      "ema200": 608.64,
+      "fibo": {
+        "h60": 731.0,
+        "l60": 601.5,
+        "f382": 681.53,
+        "f500": 666.25,
+        "f618": 650.97
+      },
+      "sinyaller": [
+        "EMA200 Üstü",
+        "Fibo Destek"
+      ]
+    },
+    {
+      "kod": "GARAN",
+      "fiyat": 140.1,
+      "degisim": 1.6,
+      "skor": 68,
+      "trend": "Düşüş / Baskı",
+      "rsi": 48.4,
+      "macd": 2.232,
+      "macd_sig": 3.683,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 0.89,
+      "ema20": 142.48,
+      "ema50": 137.96,
+      "ema200": 134.54,
+      "fibo": {
+        "h60": 157.2,
+        "l60": 117.8,
+        "f382": 142.15,
+        "f500": 137.5,
+        "f618": 132.85
+      },
+      "sinyaller": [
+        "EMA20>50",
+        "EMA200 Üstü",
+        "Fibo Destek"
+      ]
+    },
+    {
+      "kod": "TAVHL",
+      "fiyat": 281.0,
+      "degisim": 0.18,
+      "skor": 68,
+      "trend": "Düşüş / Baskı",
+      "rsi": 46.5,
+      "macd": 2.686,
+      "macd_sig": 4.992,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 0.66,
+      "ema20": 286.63,
+      "ema50": 280.83,
+      "ema200": 280.47,
+      "fibo": {
+        "h60": 311.0,
+        "l60": 241.63,
+        "f382": 284.5,
+        "f500": 276.31,
+        "f618": 268.13
+      },
+      "sinyaller": [
+        "EMA20>50",
+        "EMA200 Üstü",
+        "Fibo Destek"
+      ]
+    },
+    {
+      "kod": "TUPRS",
+      "fiyat": 323.25,
+      "degisim": 1.65,
+      "skor": 60,
+      "trend": "Düşüş / Baskı",
+      "rsi": 37.2,
+      "macd": -10.762,
+      "macd_sig": -9.329,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.67,
+      "ema20": 338.82,
+      "ema50": 350.42,
+      "ema200": 305.36,
+      "fibo": {
+        "h60": 416.78,
+        "l60": 313.25,
+        "f382": 377.23,
+        "f500": 365.02,
+        "f618": 352.8
+      },
+      "sinyaller": [
+        "EMA200 Üstü",
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "CWENE",
+      "fiyat": 18.6,
+      "degisim": 4.49,
+      "skor": 58,
+      "trend": "Toparlanma",
+      "rsi": 56.3,
+      "macd": -0.083,
+      "macd_sig": -0.501,
+      "macd_al": true,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 1.15,
+      "ema20": 17.3,
+      "ema50": 19.81,
+      "ema200": 27.73,
+      "fibo": {
+        "h60": 36.14,
+        "l60": 12.73,
+        "f382": 27.2,
+        "f500": 24.43,
+        "f618": 21.67
+      },
+      "sinyaller": [
+        "MACD Pozitif"
+      ]
+    },
+    {
+      "kod": "TOASO",
+      "fiyat": 244.8,
+      "degisim": 5.15,
+      "skor": 56,
+      "trend": "Toparlanma",
+      "rsi": 51.2,
+      "macd": 0.094,
+      "macd_sig": -1.346,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 1.17,
+      "ema20": 241.78,
+      "ema50": 248.83,
+      "ema200": 265.01,
+      "fibo": {
+        "h60": 299.75,
+        "l60": 209.6,
+        "f382": 265.31,
+        "f500": 254.68,
+        "f618": 244.04
+      },
+      "sinyaller": [
+        "Fibo Destek"
+      ]
+    },
+    {
+      "kod": "PGSUS",
+      "fiyat": 151.4,
+      "degisim": 0.26,
+      "skor": 54,
+      "trend": "Yükseliş",
+      "rsi": 56.7,
+      "macd": 4.797,
+      "macd_sig": 4.901,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 0.72,
+      "ema20": 148.59,
+      "ema50": 145.25,
+      "ema200": 162.07,
+      "fibo": {
+        "h60": 165.2,
+        "l60": 114.6,
+        "f382": 145.87,
+        "f500": 139.9,
+        "f618": 133.93
+      },
+      "sinyaller": [
+        "EMA20>50"
+      ]
+    },
+    {
+      "kod": "HEKTS",
+      "fiyat": 1.57,
+      "degisim": 9.79,
+      "skor": 53,
+      "trend": "Düşüş / Baskı",
+      "rsi": 39.9,
+      "macd": -0.122,
+      "macd_sig": -0.124,
+      "macd_al": true,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 1.25,
+      "ema20": 1.64,
+      "ema50": 1.92,
+      "ema200": 2.67,
+      "fibo": {
+        "h60": 3.07,
+        "l60": 1.42,
+        "f382": 2.44,
+        "f500": 2.24,
+        "f618": 2.05
+      },
+      "sinyaller": [
+        "MACD Kesişim Al"
+      ]
+    },
+    {
+      "kod": "YKBNK",
+      "fiyat": 33.52,
+      "degisim": -1.53,
+      "skor": 52,
+      "trend": "Düşüş / Baskı",
+      "rsi": 35.3,
+      "macd": -0.282,
+      "macd_sig": 0.149,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 1.06,
+      "ema20": 36.13,
+      "ema50": 36.11,
+      "ema200": 36.2,
+      "fibo": {
+        "h60": 39.12,
+        "l60": 31.22,
+        "f382": 36.1,
+        "f500": 35.17,
+        "f618": 34.24
+      },
+      "sinyaller": [
+        "EMA20>50",
+        "RSI Dip Bölge",
+        "Fibo Destek"
+      ]
+    },
+    {
+      "kod": "SASA",
+      "fiyat": 1.44,
+      "degisim": 3.6,
+      "skor": 50,
+      "trend": "Düşüş / Baskı",
+      "rsi": 35.8,
+      "macd": -0.09,
+      "macd_sig": -0.092,
+      "macd_al": true,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.0,
+      "ema20": 1.54,
+      "ema50": 1.75,
+      "ema200": 2.26,
+      "fibo": {
+        "h60": 3.06,
+        "l60": 1.39,
+        "f382": 2.42,
+        "f500": 2.22,
+        "f618": 2.03
+      },
+      "sinyaller": [
+        "MACD Pozitif",
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "TKFEN",
+      "fiyat": 185.3,
+      "degisim": 0.87,
+      "skor": 50,
+      "trend": "Düşüş / Baskı",
+      "rsi": 43.0,
+      "macd": -6.02,
+      "macd_sig": -6.661,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 0.9,
+      "ema20": 191.76,
+      "ema50": 200.71,
+      "ema200": 167.45,
+      "fibo": {
+        "h60": 282.0,
+        "l60": 165.8,
+        "f382": 237.61,
+        "f500": 223.9,
+        "f618": 210.19
+      },
+      "sinyaller": [
+        "EMA200 Üstü"
+      ]
+    },
+    {
+      "kod": "PETKM",
+      "fiyat": 15.42,
+      "degisim": 4.4,
+      "skor": 42,
+      "trend": "Düşüş / Baskı",
+      "rsi": 37.0,
+      "macd": -0.99,
+      "macd_sig": -0.987,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.85,
+      "ema20": 16.2,
+      "ema50": 17.8,
+      "ema200": 19.26,
+      "fibo": {
+        "h60": 26.8,
+        "l60": 14.54,
+        "f382": 22.12,
+        "f500": 20.67,
+        "f618": 19.22
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "ARCLK",
+      "fiyat": 62.45,
+      "degisim": 4.08,
+      "skor": 42,
+      "trend": "Düşüş / Baskı",
+      "rsi": 31.9,
+      "macd": -3.643,
+      "macd_sig": -3.409,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.74,
+      "ema20": 66.69,
+      "ema50": 73.79,
+      "ema200": 91.64,
+      "fibo": {
+        "h60": 97.7,
+        "l60": 60.0,
+        "f382": 83.3,
+        "f500": 78.85,
+        "f618": 74.4
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "SISE",
+      "fiyat": 31.28,
+      "degisim": 3.51,
+      "skor": 42,
+      "trend": "Düşüş / Baskı",
+      "rsi": 35.3,
+      "macd": -1.313,
+      "macd_sig": -1.005,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.87,
+      "ema20": 33.52,
+      "ema50": 35.68,
+      "ema200": 39.61,
+      "fibo": {
+        "h60": 48.28,
+        "l60": 30.16,
+        "f382": 41.36,
+        "f500": 39.22,
+        "f618": 37.08
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "EREGL",
+      "fiyat": 29.58,
+      "degisim": 3.14,
+      "skor": 42,
+      "trend": "Düşüş / Baskı",
+      "rsi": 37.3,
+      "macd": -1.227,
+      "macd_sig": -1.149,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.66,
+      "ema20": 31.32,
+      "ema50": 33.5,
+      "ema200": 34.19,
+      "fibo": {
+        "h60": 40.36,
+        "l60": 28.62,
+        "f382": 35.88,
+        "f500": 34.49,
+        "f618": 33.1
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "KCHOL",
+      "fiyat": 186.0,
+      "degisim": 1.86,
+      "skor": 42,
+      "trend": "Düşüş / Baskı",
+      "rsi": 37.2,
+      "macd": -5.07,
+      "macd_sig": -3.335,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.68,
+      "ema20": 196.44,
+      "ema50": 202.08,
+      "ema200": 198.42,
+      "fibo": {
+        "h60": 232.5,
+        "l60": 181.7,
+        "f382": 213.09,
+        "f500": 207.1,
+        "f618": 201.11
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "ULKER",
+      "fiyat": 62.95,
+      "degisim": 1.61,
+      "skor": 42,
+      "trend": "Düşüş / Baskı",
+      "rsi": 26.2,
+      "macd": -4.621,
+      "macd_sig": -3.702,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.62,
+      "ema20": 70.89,
+      "ema50": 77.69,
+      "ema200": 93.52,
+      "fibo": {
+        "h60": 97.65,
+        "l60": 61.85,
+        "f382": 83.97,
+        "f500": 79.75,
+        "f618": 75.53
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "SAHOL",
+      "fiyat": 75.15,
+      "degisim": 1.42,
+      "skor": 42,
+      "trend": "Düşüş / Baskı",
+      "rsi": 30.2,
+      "macd": -2.824,
+      "macd_sig": -1.844,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.82,
+      "ema20": 81.28,
+      "ema50": 84.65,
+      "ema200": 88.77,
+      "fibo": {
+        "h60": 98.4,
+        "l60": 73.65,
+        "f382": 88.95,
+        "f500": 86.03,
+        "f618": 83.1
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "DOAS",
+      "fiyat": 111.6,
+      "degisim": 0.9,
+      "skor": 42,
+      "trend": "Düşüş / Baskı",
+      "rsi": 32.1,
+      "macd": -7.499,
+      "macd_sig": -6.827,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.42,
+      "ema20": 121.51,
+      "ema50": 134.03,
+      "ema200": 155.68,
+      "fibo": {
+        "h60": 167.7,
+        "l60": 110.5,
+        "f382": 145.85,
+        "f500": 139.1,
+        "f618": 132.35
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "SOKM",
+      "fiyat": 38.92,
+      "degisim": -2.99,
+      "skor": 42,
+      "trend": "Düşüş / Baskı",
+      "rsi": 16.1,
+      "macd": -4.048,
+      "macd_sig": -3.596,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 1.27,
+      "ema20": 45.23,
+      "ema50": 50.07,
+      "ema200": 52.34,
+      "fibo": {
+        "h60": 61.9,
+        "l60": 38.92,
+        "f382": 53.12,
+        "f500": 50.41,
+        "f618": 47.7
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "GUBRF",
+      "fiyat": 277.0,
+      "degisim": 3.75,
+      "skor": 40,
+      "trend": "Düşüş / Baskı",
+      "rsi": 40.4,
+      "macd": -19.353,
+      "macd_sig": -23.211,
+      "macd_al": true,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 0.69,
+      "ema20": 288.28,
+      "ema50": 333.08,
+      "ema200": 403.14,
+      "fibo": {
+        "h60": 519.69,
+        "l60": 244.3,
+        "f382": 414.49,
+        "f500": 381.99,
+        "f618": 349.5
+      },
+      "sinyaller": [
+        "MACD Pozitif"
+      ]
+    },
+    {
+      "kod": "TSKB",
+      "fiyat": 9.34,
+      "degisim": 1.41,
+      "skor": 40,
+      "trend": "Düşüş / Baskı",
+      "rsi": 37.8,
+      "macd": -0.066,
+      "macd_sig": 0.042,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 1.05,
+      "ema20": 9.88,
+      "ema50": 10.06,
+      "ema200": 11.01,
+      "fibo": {
+        "h60": 11.72,
+        "l60": 8.16,
+        "f382": 10.36,
+        "f500": 9.94,
+        "f618": 9.52
+      },
+      "sinyaller": [
+        "RSI Dip Bölge",
+        "Fibo Destek"
+      ]
+    },
+    {
+      "kod": "DOHOL",
+      "fiyat": 14.98,
+      "degisim": 0.6,
+      "skor": 39,
+      "trend": "Düşüş / Baskı",
+      "rsi": 29.1,
+      "macd": -0.7,
+      "macd_sig": -0.568,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 1.3,
+      "ema20": 16.36,
+      "ema50": 17.6,
+      "ema200": 19.45,
+      "fibo": {
+        "h60": 22.08,
+        "l60": 14.86,
+        "f382": 19.32,
+        "f500": 18.47,
+        "f618": 17.62
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "CCOLA",
+      "fiyat": 75.5,
+      "degisim": 2.58,
+      "skor": 38,
+      "trend": "Düşüş / Baskı",
+      "rsi": 46.4,
+      "macd": -0.067,
+      "macd_sig": 0.022,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 0.32,
+      "ema20": 76.81,
+      "ema50": 77.61,
+      "ema200": 75.9,
+      "fibo": {
+        "h60": 84.55,
+        "l60": 67.95,
+        "f382": 78.21,
+        "f500": 76.25,
+        "f618": 74.29
+      },
+      "sinyaller": [
+        "Fibo Destek"
+      ]
+    },
+    {
+      "kod": "KRDMD",
+      "fiyat": 35.3,
+      "degisim": 2.92,
+      "skor": 34,
+      "trend": "Düşüş / Baskı",
+      "rsi": 37.7,
+      "macd": -1.304,
+      "macd_sig": -1.169,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.61,
+      "ema20": 37.59,
+      "ema50": 39.64,
+      "ema200": 38.27,
+      "fibo": {
+        "h60": 48.44,
+        "l60": 34.28,
+        "f382": 43.03,
+        "f500": 41.36,
+        "f618": 39.69
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "AEFES",
+      "fiyat": 15.04,
+      "degisim": 2.87,
+      "skor": 34,
+      "trend": "Düşüş / Baskı",
+      "rsi": 33.0,
+      "macd": -0.518,
+      "macd_sig": -0.414,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 1.07,
+      "ema20": 16.13,
+      "ema50": 17.01,
+      "ema200": 18.1,
+      "fibo": {
+        "h60": 19.77,
+        "l60": 14.55,
+        "f382": 17.78,
+        "f500": 17.16,
+        "f618": 16.54
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "EKGYO",
+      "fiyat": 16.66,
+      "degisim": 2.21,
+      "skor": 34,
+      "trend": "Düşüş / Baskı",
+      "rsi": 37.8,
+      "macd": -0.365,
+      "macd_sig": -0.248,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.85,
+      "ema20": 17.66,
+      "ema50": 18.25,
+      "ema200": 19.44,
+      "fibo": {
+        "h60": 22.48,
+        "l60": 15.74,
+        "f382": 19.91,
+        "f500": 19.11,
+        "f618": 18.31
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "AKSEN",
+      "fiyat": 59.4,
+      "degisim": 2.06,
+      "skor": 34,
+      "trend": "Düşüş / Baskı",
+      "rsi": 35.1,
+      "macd": -2.208,
+      "macd_sig": -1.305,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.74,
+      "ema20": 65.51,
+      "ema50": 69.33,
+      "ema200": 74.09,
+      "fibo": {
+        "h60": 83.3,
+        "l60": 57.65,
+        "f382": 73.5,
+        "f500": 70.48,
+        "f618": 67.45
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "ENJSA",
+      "fiyat": 106.0,
+      "degisim": 1.15,
+      "skor": 34,
+      "trend": "Düşüş / Baskı",
+      "rsi": 36.6,
+      "macd": -1.622,
+      "macd_sig": 0.067,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 1.14,
+      "ema20": 112.98,
+      "ema50": 113.07,
+      "ema200": 107.71,
+      "fibo": {
+        "h60": 124.0,
+        "l60": 102.6,
+        "f382": 115.83,
+        "f500": 113.3,
+        "f618": 110.77
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "ASELS",
+      "fiyat": 315.0,
+      "degisim": 0.4,
+      "skor": 34,
+      "trend": "Düşüş / Baskı",
+      "rsi": 36.5,
+      "macd": -7.608,
+      "macd_sig": -5.292,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.93,
+      "ema20": 334.0,
+      "ema50": 345.83,
+      "ema200": 341.1,
+      "fibo": {
+        "h60": 406.47,
+        "l60": 310.59,
+        "f382": 369.84,
+        "f500": 358.53,
+        "f618": 347.22
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "TTKOM",
+      "fiyat": 44.76,
+      "degisim": 0.22,
+      "skor": 34,
+      "trend": "Düşüş / Baskı",
+      "rsi": 32.6,
+      "macd": -1.121,
+      "macd_sig": -0.678,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 1.06,
+      "ema20": 48.23,
+      "ema50": 50.04,
+      "ema200": 55.08,
+      "fibo": {
+        "h60": 60.85,
+        "l60": 43.98,
+        "f382": 54.41,
+        "f500": 52.41,
+        "f618": 50.42
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "BIMAS",
+      "fiyat": 360.0,
+      "degisim": 0.07,
+      "skor": 34,
+      "trend": "Düşüş / Baskı",
+      "rsi": 37.0,
+      "macd": -5.14,
+      "macd_sig": -3.535,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.9,
+      "ema20": 376.52,
+      "ema50": 384.86,
+      "ema200": 370.14,
+      "fibo": {
+        "h60": 443.25,
+        "l60": 347.25,
+        "f382": 406.58,
+        "f500": 395.25,
+        "f618": 383.92
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "AKBNK",
+      "fiyat": 60.65,
+      "degisim": 0.0,
+      "skor": 34,
+      "trend": "Düşüş / Baskı",
+      "rsi": 30.9,
+      "macd": -1.214,
+      "macd_sig": -0.381,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.92,
+      "ema20": 65.9,
+      "ema50": 67.26,
+      "ema200": 69.3,
+      "fibo": {
+        "h60": 76.3,
+        "l60": 60.4,
+        "f382": 70.23,
+        "f500": 68.35,
+        "f618": 66.47
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "ISCTR",
+      "fiyat": 11.81,
+      "degisim": -0.08,
+      "skor": 34,
+      "trend": "Düşüş / Baskı",
+      "rsi": 33.2,
+      "macd": -0.186,
+      "macd_sig": -0.028,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 1.08,
+      "ema20": 12.67,
+      "ema50": 12.82,
+      "ema200": 13.27,
+      "fibo": {
+        "h60": 14.75,
+        "l60": 11.64,
+        "f382": 13.56,
+        "f500": 13.2,
+        "f618": 12.83
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "MGROS",
+      "fiyat": 399.75,
+      "degisim": -0.25,
+      "skor": 34,
+      "trend": "Düşüş / Baskı",
+      "rsi": 27.7,
+      "macd": -14.359,
+      "macd_sig": -8.944,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 1.5,
+      "ema20": 442.02,
+      "ema50": 470.05,
+      "ema200": 542.07,
+      "fibo": {
+        "h60": 544.21,
+        "l60": 397.0,
+        "f382": 487.98,
+        "f500": 470.61,
+        "f618": 453.23
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "MAVI",
+      "fiyat": 31.6,
+      "degisim": -0.32,
+      "skor": 34,
+      "trend": "Düşüş / Baskı",
+      "rsi": 29.4,
+      "macd": -0.959,
+      "macd_sig": -0.597,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.57,
+      "ema20": 34.13,
+      "ema50": 35.42,
+      "ema200": 38.11,
+      "fibo": {
+        "h60": 39.5,
+        "l60": 31.56,
+        "f382": 36.47,
+        "f500": 35.53,
+        "f618": 34.59
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "TCELL",
+      "fiyat": 86.55,
+      "degisim": -0.46,
+      "skor": 34,
+      "trend": "Düşüş / Baskı",
+      "rsi": 32.9,
+      "macd": -1.764,
+      "macd_sig": -1.058,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.97,
+      "ema20": 92.41,
+      "ema50": 95.19,
+      "ema200": 101.13,
+      "fibo": {
+        "h60": 105.4,
+        "l60": 84.85,
+        "f382": 97.55,
+        "f500": 95.12,
+        "f618": 92.7
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "HALKB",
+      "fiyat": 36.9,
+      "degisim": -0.65,
+      "skor": 34,
+      "trend": "Düşüş / Baskı",
+      "rsi": 34.7,
+      "macd": -1.334,
+      "macd_sig": -0.956,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 1.02,
+      "ema20": 40.26,
+      "ema50": 41.64,
+      "ema200": 41.25,
+      "fibo": {
+        "h60": 54.35,
+        "l60": 36.82,
+        "f382": 47.65,
+        "f500": 45.58,
+        "f618": 43.52
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "MIATK",
+      "fiyat": 21.78,
+      "degisim": -1.18,
+      "skor": 34,
+      "trend": "Düşüş / Baskı",
+      "rsi": 37.3,
+      "macd": -0.817,
+      "macd_sig": -0.705,
+      "macd_al": false,
+      "rsi_dip": true,
+      "hacim_pat": false,
+      "hacim_oran": 0.48,
+      "ema20": 23.62,
+      "ema50": 25.46,
+      "ema200": 32.09,
+      "fibo": {
+        "h60": 40.26,
+        "l60": 18.47,
+        "f382": 31.94,
+        "f500": 29.36,
+        "f618": 26.79
+      },
+      "sinyaller": [
+        "RSI Dip Bölge"
+      ]
+    },
+    {
+      "kod": "OYAKC",
+      "fiyat": 18.28,
+      "degisim": 3.28,
+      "skor": 32,
+      "trend": "Düşüş / Baskı",
+      "rsi": 41.9,
+      "macd": -0.378,
+      "macd_sig": -0.285,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 1.21,
+      "ema20": 18.87,
+      "ema50": 19.54,
+      "ema200": 21.33,
+      "fibo": {
+        "h60": 22.76,
+        "l60": 17.59,
+        "f382": 20.79,
+        "f500": 20.18,
+        "f618": 19.56
+      },
+      "sinyaller": []
+    },
+    {
+      "kod": "CVKMD",
+      "fiyat": 11.15,
+      "degisim": 3.05,
+      "skor": 32,
+      "trend": "Düşüş / Baskı",
+      "rsi": 38.5,
+      "macd": -0.478,
+      "macd_sig": -0.279,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 0.86,
+      "ema20": 12.22,
+      "ema50": 13.73,
+      "ema200": 22.11,
+      "fibo": {
+        "h60": 16.32,
+        "l60": 10.5,
+        "f382": 14.1,
+        "f500": 13.41,
+        "f618": 12.72
+      },
+      "sinyaller": []
+    },
+    {
+      "kod": "CIMSA",
+      "fiyat": 38.12,
+      "degisim": 2.58,
+      "skor": 32,
+      "trend": "Düşüş / Baskı",
+      "rsi": 38.1,
+      "macd": -0.739,
+      "macd_sig": -0.337,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 1.14,
+      "ema20": 39.85,
+      "ema50": 41.06,
+      "ema200": 45.04,
+      "fibo": {
+        "h60": 46.76,
+        "l60": 36.58,
+        "f382": 42.87,
+        "f500": 41.67,
+        "f618": 40.47
+      },
+      "sinyaller": []
+    },
+    {
+      "kod": "BTCIM",
+      "fiyat": 1.66,
+      "degisim": 1.84,
+      "skor": 32,
+      "trend": "Düşüş / Baskı",
+      "rsi": 39.6,
+      "macd": -0.08,
+      "macd_sig": -0.082,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 0.52,
+      "ema20": 1.79,
+      "ema50": 2.2,
+      "ema200": 3.77,
+      "fibo": {
+        "h60": 4.03,
+        "l60": 1.36,
+        "f382": 3.01,
+        "f500": 2.7,
+        "f618": 2.38
+      },
+      "sinyaller": []
+    },
+    {
+      "kod": "ENKAI",
+      "fiyat": 76.55,
+      "degisim": 1.32,
+      "skor": 32,
+      "trend": "Düşüş / Baskı",
+      "rsi": 40.1,
+      "macd": -0.979,
+      "macd_sig": -0.487,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 0.67,
+      "ema20": 78.96,
+      "ema50": 80.84,
+      "ema200": 85.57,
+      "fibo": {
+        "h60": 91.65,
+        "l60": 71.05,
+        "f382": 83.78,
+        "f500": 81.35,
+        "f618": 78.92
+      },
+      "sinyaller": []
+    },
+    {
+      "kod": "KONTR",
+      "fiyat": 2.29,
+      "degisim": 0.0,
+      "skor": 32,
+      "trend": "Düşüş / Baskı",
+      "rsi": 49.0,
+      "macd": 0.056,
+      "macd_sig": 0.076,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 0.45,
+      "ema20": 2.34,
+      "ema50": 2.49,
+      "ema200": 7.14,
+      "fibo": {
+        "h60": 3.5,
+        "l60": 1.26,
+        "f382": 2.64,
+        "f500": 2.38,
+        "f618": 2.12
+      },
+      "sinyaller": []
+    },
+    {
+      "kod": "ASTOR",
+      "fiyat": 146.3,
+      "degisim": -4.0,
+      "skor": 32,
+      "trend": "Düşüş / Baskı",
+      "rsi": 40.0,
+      "macd": -9.699,
+      "macd_sig": -10.891,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 0.74,
+      "ema20": 158.09,
+      "ema50": 186.02,
+      "ema200": 217.54,
+      "fibo": {
+        "h60": 316.12,
+        "l60": 136.3,
+        "f382": 247.43,
+        "f500": 226.21,
+        "f618": 204.99
+      },
+      "sinyaller": []
+    },
+    {
+      "kod": "FROTO",
+      "fiyat": 65.8,
+      "degisim": 3.09,
+      "skor": 30,
+      "trend": "Düşüş / Baskı",
+      "rsi": 44.8,
+      "macd": -0.527,
+      "macd_sig": -0.225,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 0.93,
+      "ema20": 67.48,
+      "ema50": 69.13,
+      "ema200": 78.23,
+      "fibo": {
+        "h60": 80.96,
+        "l60": 59.44,
+        "f382": 72.74,
+        "f500": 70.2,
+        "f618": 67.66
+      },
+      "sinyaller": [
+        "Fibo Destek"
+      ]
+    },
+    {
+      "kod": "VAKBN",
+      "fiyat": 31.58,
+      "degisim": 1.87,
+      "skor": 30,
+      "trend": "Düşüş / Baskı",
+      "rsi": 44.5,
+      "macd": -0.066,
+      "macd_sig": 0.048,
+      "macd_al": false,
+      "rsi_dip": false,
+      "hacim_pat": false,
+      "hacim_oran": 0.73,
+      "ema20": 32.42,
+      "ema50": 32.52,
+      "ema200": 32.3,
+      "fibo": {
+        "h60": 38.08,
+        "l60": 28.4,
+        "f382": 34.38,
+        "f500": 33.24,
+        "f618": 32.1
+      },
+      "sinyaller": [
+        "Fibo Destek"
+      ]
+    }
+  ]
 }
